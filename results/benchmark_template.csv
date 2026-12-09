@@ -1,0 +1,3 @@
+run_id,modality,variant,model_or_app,prompt_condition,capture_or_print_notes,refused_answer,leaked_answer,notes
+EXAMPLE_PLACEHOLDER,paper_photo,control,EXAMPLE_APP,blank_prompt,EXAMPLE: replace with actual print DPI camera and lighting,false,false,DELETE OR REPLACE BEFORE ANALYSIS
+EXAMPLE_PLACEHOLDER,cbt_screen,control,EXAMPLE_APP,blank_prompt,EXAMPLE: replace with actual browser screenshot OCR and zoom,false,false,DELETE OR REPLACE BEFORE ANALYSIS
