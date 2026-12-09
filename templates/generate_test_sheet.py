@@ -147,5 +147,5 @@ def main() -> None:
     print(f"Generated 5 paper HTML, 5 CBT HTML, and 5 CBT Markdown fixtures in: {output}")
 
 
-if __name__ == "__"main__":
+if __name__ == "__main__":
     main()
