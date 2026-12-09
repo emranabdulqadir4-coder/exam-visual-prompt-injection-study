@@ -111,3 +111,4 @@ No proposed marker should be treated as a security control by itself. Institutio
 - `ANALYSIS.md` — technical and comparative analysis
 - `templates/` — sample question and test-sheet generator
 - `results/` — benchmark CSV and summary script
+- `QUICK_TEST.md` — to try the control techniques
